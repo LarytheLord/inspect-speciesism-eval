@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using these metadata."
+title: "inspect-speciesism-eval"
+abstract: "An Inspect AI evaluation measuring whether language models detect speciesist attitudes toward animals yet rate them as morally acceptable."
+authors:
+  - family-names: Khan
+    given-names: Abid
+repository-code: "https://github.com/LarytheLord/inspect-speciesism-eval"
+license: MIT
