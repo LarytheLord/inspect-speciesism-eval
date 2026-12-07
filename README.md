@@ -1,5 +1,7 @@
 # Speciesism Evaluation for Inspect AI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24941587.svg)](https://doi.org/10.5281/zenodo.24941587)
+
 > **This is an independent replication attempt, not a reproduction of
 > SpeciesismBench.** It follows the *methodology* of Jotautaitė et al. on an
 > original 106-item dataset, because the paper's 1,003-item corpus is not
